@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <title>My Homework List</title>
+  </head>
+  <body
+    class="bg-gradient-to-b from-cyan-50 to-cyan-100 min-h-screen flex items-center justify-center font-sans"
+  >
+    <div
+      class="container flex flex-col gap-8 items-center p-6 bg-white rounded-3xl shadow-xl w-full max-w-md"
+    >
+      <div class="flex w-full gap-3">
+        <input
+          class="inp flex-1 text-xl p-3 rounded-xl border border-gray-300 focus:outline-none focus:ring-2 focus:ring-cyan-400 transition"
+          type="text"
+          placeholder="Write your homework..."
+        />
+        <button
+          id="btn"
+          class="bg-cyan-500 hover:bg-cyan-600 text-white px-5 rounded-xl transition shadow-md"
+        >
+          Add
+        </button>
+      </div>
+      <div class="w-full bg-gray-50 p-5 rounded-2xl shadow-inner">
+        <p class="text-xl font-semibold mb-3">My Homeworks:</p>
+        <div class="para flex flex-col gap-3 text-lg"></div>
+      </div>
+
+      <button
+        id="clean"
+        class="w-full py-3 bg-red-400 hover:bg-red-500 text-white rounded-xl font-bold transition shadow-md"
+      >
+        Clean All
+      </button>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
